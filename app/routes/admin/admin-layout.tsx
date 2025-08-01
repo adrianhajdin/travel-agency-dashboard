@@ -29,7 +29,7 @@ const AdminLayout = () => {
             <MobileSidebar />
 
             <aside className="w-full max-w-[270px] hidden lg:block">
-                <SidebarComponent width={270} enableGestures={false}>
+                <SidebarComponent width={270} className="h-full" enableGestures={false}>
                     <NavItems />
                 </SidebarComponent>
             </aside>
